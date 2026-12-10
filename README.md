@@ -10,6 +10,14 @@
   <img src="assets/gui/screenshots/01-overview.png" alt="Bridge AI Studio 现代工作台 · 工程总览" width="100%">
 </p>
 
+## 课题组信息
+
+**中南大学 · 吕飞副教授课题组**
+
+- **研究方向**：人工智能技术与土木工程行业背景的交叉研究。
+- **个人主页**：[吕飞 · 中南大学](https://faculty.csu.edu.cn/lvfei1/zh_CN/index/203871/list/index.htm)
+- **联系方式**：[lyufei@csu.edu.cn](mailto:lyufei@csu.edu.cn)
+
 ## 启动工作台
 
 首次使用请先[安装项目依赖和下载分割权重](#10-技术栈与依赖)。使用默认的 DeepSeek 模型配置时，在仓库根目录按 `.env.example` 创建 `.env`，填写 `DEEPSEEK_API_KEY`。
