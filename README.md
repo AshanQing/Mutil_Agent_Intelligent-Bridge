@@ -18,7 +18,7 @@
 - **个人主页**：[吕飞 · 中南大学](https://faculty.csu.edu.cn/lvfei1/zh_CN/index/203871/list/index.htm)
 - **联系方式**：[lyufei@csu.edu.cn](mailto:lyufei@csu.edu.cn)
 
-> 🔎 **想一起合作**？看这里 [研究需求](#14-研究需求)。
+> 🔎 **想一起合作**？先看这里👋 [研究需求](#14-研究需求)。
 
 ## 启动工作台
 
@@ -851,7 +851,7 @@ tests/test_graph_v2.py               显式协调图路由、交接与结束条�
 ## 14. 研究需求
 
 <p align="center">
-  <a href="mailto:lyufei@csu.edu.cn"><img src="https://img.shields.io/badge/%F0%9F%91%89%20%E7%9C%8B%E8%BF%99%E9%87%8C-%E7%A0%94%E7%A9%B6%E9%9C%80%E6%B1%82%E4%B8%8E%E8%81%94%E5%90%88%E7%A0%94%E5%8F%91-E4572E?style=for-the-badge" alt="看这里：研究需求与联合研发"></a>
+  <img src="https://img.shields.io/badge/%F0%9F%91%89%20%E7%9C%8B%E8%BF%99%E9%87%8C-%E7%A0%94%E7%A9%B6%E9%9C%80%E6%B1%82%E4%B8%8E%E8%81%94%E5%90%88%E7%A0%94%E5%8F%91-E4572E?style=for-the-badge" alt="看这里：研究需求与联合研发">
 </p>
 
 本项目为课题组研究原型，已跑通从布跨到承载力验算的全流程。下一阶段拟围绕设计经验、设计条件与设计场景继续深化，具体需求如下，欢迎专业设计单位联合研发。
